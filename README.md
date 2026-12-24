@@ -119,3 +119,7 @@ VS Code and Store apps such as Notepad and Paint can only be moved when they hav
 ## Credits
 
 The Remote Desktop hosting in `Tray.cs` is adapted from [child-desktop-kit](https://github.com/CiprianCodes/child-desktop-kit) by CiprianCodes, under the MIT License. See [LICENSE-child-desktop-kit.txt](LICENSE-child-desktop-kit.txt).
+
+## License
+
+[MIT](LICENSE)
